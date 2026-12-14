@@ -1,0 +1,6 @@
+{
+  "name": "Gitinclo Release Studio",
+  "description": "Monetization modeling, repository consolidation, and public release readiness workbench for the Gitinclo product portfolio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
